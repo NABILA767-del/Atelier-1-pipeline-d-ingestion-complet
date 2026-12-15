@@ -1,0 +1,20 @@
+# Environnements
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Données et entrepôt (générés par le pipeline)
+var/
+
+# Fichiers temporaires de test
+tmp_*.json
+tmp_*.xlsx
+tmp_*.pdf
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
